@@ -1,0 +1,71 @@
+body{
+  font-family: Arial, sans-serif;
+  padding: 25px;
+  background-color: #1a1a1a; /* Dark background */
+  color: #e0e0e0; /* Light text color */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+.container {
+    width: 100%;
+    max-width: 600px;
+    background-color: #2a2a2a; /* Slightly lighter dark for container */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.5); /* Red glow effect */
+    text-align: center;
+}
+.page-title {
+    color: #ff0000; /* Red title */
+    margin-bottom: 30px;
+    text-shadow: 0 0 5px rgba(255, 0, 0, 0.7); /* Subtle red glow for title */
+}
+.tournament-card {
+    border: 1px solid #ff0000; /* Red border */
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #333; /* Darker grey for cards */
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.3); /* Red glow for cards */
+}
+.tournament-card h2 {
+    color: #ff0000; /* Red heading for cards */
+    margin-top: 0;
+}
+.tournament-card p {
+    font-size: 1.1em;
+    color: #ccc; /* Lighter grey for card text */
+    margin-bottom: 15px;
+}
+/* New styles for date and details */
+.tournament-date {
+    font-size: 1em;
+    color: #ffcc00; /* A yellow/orange color for date */
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.tournament-details {
+    font-size: 0.95em;
+    color: #b0b0b0; /* Slightly darker grey for details */
+    margin-bottom: 5px;
+}
+
+.register-button {
+    display: inline-block;
+    background: linear-gradient(to bottom, #ff3333, #cc0000); /* Red gradient for glossy look */
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.3); /* Glossy depth */
+    border: none;
+}
+.register-button:hover {
+    background: linear-gradient(to bottom, #cc0000, #990000); /* Darker red on hover */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.2); /* More prominent shadow on hover */
+}
